@@ -15,6 +15,7 @@ The seminar is held in a round-robin fashion.
 * Shiyu Hou
 * Youxin Pang
 * Weize Quan
+* Jingen Jiang
 
 ## Information
 
