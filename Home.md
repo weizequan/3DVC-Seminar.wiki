@@ -22,5 +22,5 @@ The seminar is held in a round-robin fashion.
 
 * Date: 2020/7/27
 * Speaker: Ruisong Zhang
-* Title: iMapper: Interaction-guided Scene Mapping from Monocular Videos
-* Link: http://geometry.cs.ucl.ac.uk/projects/2019/imapper/
+* Title: Bringing Old Photos Back to Life
+* Link: https://openaccess.thecvf.com/content_CVPR_2020/papers/Wan_Bringing_Old_Photos_Back_to_Life_CVPR_2020_paper.pdf
