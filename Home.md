@@ -11,11 +11,11 @@ Our **3DVC Seminar** is held on every **Monday** (holidays excepted).
 The seminar is held in a round-robin fashion.
 
 * Ruisong Zhang
+* Weize Quan
 * Chaoqun Wang
 * Shiyu Hou
 * Shuo Liu
 * Youxin Pang
-* Weize Quan
 * Jingen Jiang
 
 ## Information
@@ -24,3 +24,8 @@ The seminar is held in a round-robin fashion.
 * Speaker: Ruisong Zhang
 * Title: Bringing Old Photos Back to Life
 * Link: http://raywzy.com/Old_Photo/
+
+* Date: 2020/8/3
+* Speaker: Weize Quan
+* Title: Recurrent Feature Reasoning for Image Inpainting
+* Link: https://openaccess.thecvf.com/content_CVPR_2020/papers/Li_Recurrent_Feature_Reasoning_for_Image_Inpainting_CVPR_2020_paper.pdf
