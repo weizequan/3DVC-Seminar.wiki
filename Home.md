@@ -25,6 +25,7 @@ The seminar is held in a round-robin fashion.
 * Title: Bringing Old Photos Back to Life
 * Link: http://raywzy.com/Old_Photo/
 
+***
 * Date: 2020/8/3
 * Speaker: Weize Quan
 * Title: Recurrent Feature Reasoning for Image Inpainting
