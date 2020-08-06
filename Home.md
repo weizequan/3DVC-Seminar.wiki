@@ -12,11 +12,11 @@ The seminar is held in a round-robin fashion.
 
 * Ruisong Zhang
 * Weize Quan
-* Chaoqun Wang
 * Shiyu Hou
 * Shuo Liu
 * Youxin Pang
 * Jingen Jiang
+* Chaoqun Wang
 
 ## Information
 
