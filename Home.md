@@ -30,3 +30,9 @@ The seminar is held in a round-robin fashion.
 * Speaker: Weize Quan
 * Title: Recurrent Feature Reasoning for Image Inpainting
 * Link: https://openaccess.thecvf.com/content_CVPR_2020/papers/Li_Recurrent_Feature_Reasoning_for_Image_Inpainting_CVPR_2020_paper.pdf
+
+***
+* Date: 2020/8/10
+* Speaker: Shiyu Hou
+* Title: ABCNet:Real-time Scene Text Spotting with Adaptive Bezier-Curve Network
+* Link: https://arxiv.org/abs/2002.10200v2
