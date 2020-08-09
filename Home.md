@@ -34,5 +34,5 @@ The seminar is held in a round-robin fashion.
 ***
 * Date: 2020/8/10
 * Speaker: Shiyu Hou
-* Title: ABCNet:Real-time Scene Text Spotting with Adaptive Bezier-Curve Network
+* Title: ABCNet: Real-time Scene Text Spotting with Adaptive Bezier-Curve Network
 * Link: https://arxiv.org/abs/2002.10200v2
