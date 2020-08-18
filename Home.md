@@ -36,3 +36,9 @@ The seminar is held in a round-robin fashion.
 * Speaker: Shiyu Hou
 * Title: ABCNet: Real-time Scene Text Spotting with Adaptive Bezier-Curve Network
 * Link: https://arxiv.org/abs/2002.10200v2
+
+***
+* Date: 2020/8/18
+* Speaker: Shuo Liu
+* Title: Audio-Visual Event Localization in Unconstrained Videos
+* Link: https://www.researchgate.net/publication/324005880_Audio-Visual_Event_Localization_in_Unconstrained_Videos
