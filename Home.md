@@ -42,3 +42,9 @@ The seminar is held in a round-robin fashion.
 * Speaker: Shuo Liu
 * Title: Audio-Visual Event Localization in Unconstrained Videos
 * Link: https://www.researchgate.net/publication/324005880_Audio-Visual_Event_Localization_in_Unconstrained_Videos
+
+***
+* Date: 2020/8/25
+* Speaker: Youxin Pang
+* Title: Single Image Reflection Removal through Cascaded Refinement
+* Link: https://openaccess.thecvf.com/content_CVPR_2020/html/Li_Single_Image_Reflection_Removal_Through_Cascaded_Refinement_CVPR_2020_paper.html
