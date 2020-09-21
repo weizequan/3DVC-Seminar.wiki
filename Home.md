@@ -59,4 +59,4 @@ The seminar is held in a round-robin fashion.
 * Date：2020/9/15
 * Speaker: Weize Quan
 * Title: Learning to See Through Obstructions with Layered Decomposition
-* Link: [https://arxiv.org/abs/2008.04902)
+* Link: [https://arxiv.org/abs/2008.04902](https://arxiv.org/abs/2008.04902)
