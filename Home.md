@@ -59,7 +59,7 @@ The seminar is held in a round-robin fashion.
 * Date：2020/9/8
 * Speaker: Chaoqun Wang
 * Title: Learning to Cartoonize Using White-box Cartoon Representations
-* Link: [https://github.com/SystemErrorWang/White-box-Cartoonization/blob/master/paper/06791.pdf)
+* Link: [https://github.com/SystemErrorWang/White-box-Cartoonization/blob/master/paper/06791.pdf](https://github.com/SystemErrorWang/White-box-Cartoonization/blob/master/paper/06791.pdf)
 
 ***
 * Date：2020/9/15
