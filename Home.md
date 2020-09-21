@@ -56,7 +56,14 @@ The seminar is held in a round-robin fashion.
 * Link: [https://ieeexplore.ieee.org/document/8931757](https://ieeexplore.ieee.org/document/8931757)
 
 ***
+* Date：2020/9/8
+* Speaker: Chaoqun Wang
+* Title: Learning to Cartoonize Using White-box Cartoon Representations
+* Link: [https://github.com/SystemErrorWang/White-box-Cartoonization/blob/master/paper/06791.pdf)
+
+***
 * Date：2020/9/15
 * Speaker: Weize Quan
 * Title: Learning to See Through Obstructions with Layered Decomposition
 * Link: [https://arxiv.org/abs/2008.04902](https://arxiv.org/abs/2008.04902)
+
