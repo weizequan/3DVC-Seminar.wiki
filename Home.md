@@ -67,3 +67,8 @@ The seminar is held in a round-robin fashion.
 * Title: Learning to See Through Obstructions with Layered Decomposition
 * Link: [https://arxiv.org/abs/2008.04902](https://arxiv.org/abs/2008.04902)
 
+* Date: 2020/9/22
+* Speaker: Ruisong Zhang
+* Title: Thinking in Frequency: Face Forgery Detection by Mining Frequency-aware Clues
+* Link: https://arxiv.org/abs/2007.09355
+
