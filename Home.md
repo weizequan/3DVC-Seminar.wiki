@@ -6,6 +6,12 @@ Our **3DVC Seminar** is held on every **Monday** (holidays excepted).
 
 * Time: 9: 30 - 10: 30
 
+## Software
+* Link: [办公软件、设计软件、编程软件集合](https://mp.weixin.qq.com/s/ZuKohAeMMHpQHq9yPp_3Gg)
+* Link: [福昕pdf阅读编辑器](https://mp.weixin.qq.com/s/zS-iNUuc55W7z3yDvMG1kg)
+
+Our **3DVC Seminar** is held on every **Monday** (holidays excepted).
+
 ## Speakers
 
 The seminar is held in a round-robin fashion.
