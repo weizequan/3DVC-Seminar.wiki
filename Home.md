@@ -77,3 +77,8 @@ The seminar is held in a round-robin fashion.
 * Title: Thinking in Frequency: Face Forgery Detection by Mining Frequency-aware Clues
 * Link: https://arxiv.org/abs/2007.09355
 
+***
+* Date: 2020/9/29
+* Speaker: Shuo Liu
+* Title: Jasper: An End-to-End Convolutional Neural Acoustic Model
+* Link: https://www.researchgate.net/publication/335829141_Jasper_An_End-to-End_Convolutional_Neural_Acoustic_Model
