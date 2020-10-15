@@ -20,6 +20,7 @@ The seminar is held in a round-robin fashion.
 * Shuo Liu
 * Youxin Pang
 * Jingen Jiang
+* Han Sun
 * Chaoqun Wang
 
 ## Information
