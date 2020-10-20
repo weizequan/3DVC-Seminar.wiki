@@ -83,3 +83,9 @@ The seminar is held in a round-robin fashion.
 * Speaker: Shuo Liu
 * Title: Jasper: An End-to-End Convolutional Neural Acoustic Model
 * Link: https://www.researchgate.net/publication/335829141_Jasper_An_End-to-End_Convolutional_Neural_Acoustic_Model
+
+***
+* Date: 2020/10/20
+* Speaker: Jingen Jiang
+* Title: MTRNet++: One-stage mask-based scene text eraser
+* Link: https://arxiv.org/pdf/1912.07183.pdf
