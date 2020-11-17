@@ -101,4 +101,4 @@ https://openaccess.thecvf.com/content_CVPR_2020/papers/Zhou_Interactive_Two-Stre
 * Date：2020/11/17
 * Speaker: Chaoqun Wang
 * Title: Closed-loop Matters: Dual Regression Networks forSingle Image Super-Resolution
-* Link: [Paper](https://arxiv.org/pdf/2003.07018.pdf)[Code](https://github.com/guoyongcs/DRN)
+* Link: [Paper](https://arxiv.org/pdf/2003.07018.pdf)   [Code](https://github.com/guoyongcs/DRN)
