@@ -96,3 +96,9 @@ https://openaccess.thecvf.com/content_CVPR_2020/papers/Zhou_Interactive_Two-Stre
 * Speaker: Jingen Jiang
 * Title: MTRNet++: One-stage mask-based scene text eraser
 * Link: https://arxiv.org/pdf/1912.07183.pdf
+
+***
+* Date：2020/11/17
+* Speaker: Chaoqun Wang
+* Title: Closed-loop Matters: Dual Regression Networks forSingle Image Super-Resolution
+* Link: [Paper](https://arxiv.org/pdf/2003.07018.pdf)
