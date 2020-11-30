@@ -102,3 +102,9 @@ https://openaccess.thecvf.com/content_CVPR_2020/papers/Zhou_Interactive_Two-Stre
 * Speaker: Chaoqun Wang
 * Title: Closed-loop Matters: Dual Regression Networks forSingle Image Super-Resolution
 * Link: [Paper](https://arxiv.org/pdf/2003.07018.pdf)   [Code](https://github.com/guoyongcs/DRN)
+
+***
+* Date：2020/11/24
+* Speaker: Ruisong Zhang
+* Title: JigsawNet: Shredded Image Reassembly using Convolutional Neural Network and Loop-based Composition
+* Link: https://arxiv.org/abs/1809.04137
