@@ -92,7 +92,7 @@ The seminar is held in a round-robin fashion.
 https://openaccess.thecvf.com/content_CVPR_2020/papers/Zhou_Interactive_Two-Stream_Decoder_for_Accurate_and_Fast_Saliency_Detection_CVPR_2020_paper.pdf
 
 ***
-* Date: 2020/10/20
+* Date: 2020/10/27
 * Speaker: Jingen Jiang
 * Title: MTRNet++: One-stage mask-based scene text eraser
 * Link: https://arxiv.org/pdf/1912.07183.pdf
