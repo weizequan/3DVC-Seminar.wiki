@@ -108,3 +108,9 @@ https://openaccess.thecvf.com/content_CVPR_2020/papers/Zhou_Interactive_Two-Stre
 * Speaker: Ruisong Zhang
 * Title: JigsawNet: Shredded Image Reassembly using Convolutional Neural Network and Loop-based Composition
 * Link: https://arxiv.org/abs/1809.04137
+***
+* Date：2020/12/01
+* Speaker: Chaoqun Wang
+* Title: Transformer的基本原理及应用
+* Link: [The Illustrated Transformer](http://jalammar.github.io/illustrated-transformer)   [Illustrated: Self-Attention](https://towardsdatascience.com/illustrated-self-attention-2d627e33b20a)
+***
