@@ -18,10 +18,10 @@ The seminar is held in a round-robin fashion.
 * Shiyu Hou
 * Shuo Liu
 * Jingen Jiang
-* Han Sun
+* Meihua Zhao
+* Keqiang Li
 * Jiaxi Chen
 * Youxin Pang
-* Pengfei Deng
 
 ## Information
 
