@@ -20,10 +20,10 @@ The seminar is held in a round-robin fashion.
 * Jingen Jiang
 * Meihua Zhao
 * Keqiang Li
-* Jiaxi Chen
+* Youxin Pang
 * Ziqi Zhou
 * Hanxiao Wang
-* Youxin Pang
+* Jiaxi Chen
 * Xianhui Wu
 
 ## Information
