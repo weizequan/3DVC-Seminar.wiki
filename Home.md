@@ -21,6 +21,8 @@ The seminar is held in a round-robin fashion.
 * Meihua Zhao
 * Keqiang Li
 * Jiaxi Chen
+* Ziqi Zhou
+* Hanxiao Wang
 * Youxin Pang
 * Xianhui Wu
 
