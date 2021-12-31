@@ -4,3 +4,6 @@
 
 ## Point Cloud Processing
 * Book: [Point-Based Graphics](https://www.sciencedirect.com/book/9780123706041/point-based-graphics)
+
+## Geometry & Algebra
+* Software: [Geometry, Algebra, and Algorithms](http://www-sop.inria.fr/teams/galaad-static/)
