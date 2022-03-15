@@ -15,16 +15,16 @@ Our **3DVC Seminar** is held on every **Tuesday** (holidays excepted).
 The seminar is held in a round-robin fashion.
 
 * Weize Quan
+* Zeyu Shen
 * Shiyu Hou
-* Shuo Liu
 * Jingen Jiang
-* Meihua Zhao
-* Keqiang Li
+* Pengfei Deng
+* Mingyang Zhao
 * Youxin Pang
+* Shuo Liu
 * Ziqi Zhou
 * Hanxiao Wang
 * Jiaxi Chen
-* Xianhui Wu
 
 ## Information
 
