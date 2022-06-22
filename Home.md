@@ -24,6 +24,12 @@ The seminar is held in a round-robin fashion.
 * Hanxiao Wang
 * Jiaxi Chen
 * Hang Liu
+* Jiangyan Wu
+* Kai Lei
+* Zhipeng Yuan
+* jingzhao Xu
+* Chuyi Wang
+* Zhenyu Zhang
 
 ## Information
 
