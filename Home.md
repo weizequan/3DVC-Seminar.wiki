@@ -16,15 +16,14 @@ The seminar is held in a round-robin fashion.
 
 * Weize Quan
 * Zeyu Shen
-* Shiyu Hou
 * Jingen Jiang
 * Pengfei Deng
 * Mingyang Zhao
 * Youxin Pang
-* Shuo Liu
 * Ziqi Zhou
 * Hanxiao Wang
 * Jiaxi Chen
+* Hang Liu
 
 ## Information
 
