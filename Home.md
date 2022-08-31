@@ -2,9 +2,9 @@
 
 ## Introduction
 
-Our **3DVC Seminar** is held on every **Tuesday** (holidays excepted).
+Our **3DVC Seminar** is held on every **Friday** (holidays excepted).
 
-* Time: 18: 30 - 20: 30
+* Time: 15: 30 - 17: 00
 
 ## Software
 * Link: [办公软件、设计软件、编程软件集合](https://mp.weixin.qq.com/s/ZuKohAeMMHpQHq9yPp_3Gg)
