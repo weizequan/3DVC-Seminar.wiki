@@ -15,7 +15,6 @@ Our **3DVC Seminar** is held on every **Friday** (holidays excepted).
 The seminar is held in a round-robin fashion.
 
 * Ziqi Zhou, Hanxiao Wang
-* Hang Liu, Jiangyan Wu
 * Kai Lei, Zhenyu Zhang, Yingrui Wu
 * Kai Li
 * Weize Quan
