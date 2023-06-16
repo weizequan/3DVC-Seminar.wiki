@@ -17,7 +17,6 @@ The seminar is held in a round-robin fashion.
 * Ziqi Zhou, Hanxiao Wang
 * Kai Lei, Zhenyu Zhang, Yingrui Wu
 * Kai Li
-* Weize Quan
 * Zeyu Shen
 * Jieyin Yang
 * Pengfei Deng
