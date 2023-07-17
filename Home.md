@@ -14,18 +14,19 @@ Our **3DVC Seminar** is held on every **Friday** (holidays excepted).
 
 The seminar is held in a round-robin fashion.
 
-* Ziqi Zhou, Hanxiao Wang
-* Kai Lei, Zhenyu Zhang, Yingrui Wu
+* Yingrui Wu, Yu Du, Zhengwei Wu
+* Ziqi Zhou
+* Hanxiao Wang
+* Kai Lei
+* Zhenyu Zhang
 * Kai Li
 * Zeyu Shen
 * Jieyin Yang
 * Pengfei Deng
 * Mingyang Zhao
 * Zheng Zeng
-* Youxin Pang
 * Jiaxi Chen
 * Jin Zhang
-* Jingen Jiang
 
 
 ## Information
