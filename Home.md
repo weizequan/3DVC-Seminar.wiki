@@ -27,6 +27,7 @@ The seminar is held in a round-robin fashion.
 * Zheng Zeng
 * Jiaxi Chen
 * Jin Zhang
+* Pu Li
 
 
 ## Information
