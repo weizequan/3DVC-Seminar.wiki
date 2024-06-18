@@ -14,8 +14,10 @@ Our **3DVC Seminar** is held on every **Friday** (holidays excepted).
 
 The seminar is held in a round-robin fashion.
 
-* Yingrui Wu, Yu Du
-* Zhengwei Wu，Yushuai Song
+* Yingrui Wu
+* Yu Du
+* Zhengwei Wu
+* Yushuai Song
 * Ziqi Zhou
 * Hanxiao Wang
 * Kai Lei
@@ -23,10 +25,8 @@ The seminar is held in a round-robin fashion.
 * Kai Li
 * Zeyu Shen
 * Jieyin Yang
-* Pengfei Deng
 * Mingyang Zhao
 * Zheng Zeng
-* Jiaxi Chen
 * Jin Zhang
 * Pu Li
 
