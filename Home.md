@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Our **3DVC Seminar** is held on every **Friday** (holidays excepted).
+Our **3DVC Seminar** is held on every **Wednesday** (holidays excepted).
 
 * Time: 15: 30 - 17: 00
 
@@ -15,21 +15,18 @@ Our **3DVC Seminar** is held on every **Friday** (holidays excepted).
 The seminar is held in a round-robin fashion.
 
 * Yingrui Wu
-* Yu Du
 * Zhengwei Wu
-* Yushuai Song
-* Ziqi Zhou
-* Hanxiao Wang
-* Kai Lei
-* Zhenyu Zhang
-* Kai Li
+* Yu Du
+* Yushuai Song, Yuyang Yan
+* Feiyu Wang, Yihang He
 * Zeyu Shen
-* Jieyin Yang
-* Mingyang Zhao
-* Zheng Zeng
 * Jin Zhang
 * Pu Li
-
+* Mingyang Zhao
+* Kai Lei
+* Zhenyu Zhang
+* Ziqi Zhou
+* Hanxiao Wang
 
 ## Information
 
