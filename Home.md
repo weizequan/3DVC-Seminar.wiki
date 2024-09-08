@@ -18,7 +18,7 @@ The seminar is held in a round-robin fashion.
 * Zhengwei Wu
 * Yu Du
 * Yushuai Song, Yuyang Yan
-* Feiyu Wang, Yihang He
+* Tianyu Wang, Yihang He
 * Zeyu Shen
 * Jin Zhang
 * Pu Li
